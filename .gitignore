@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Local database and personal authentication data
+DATA/app.db
+DATA/users.txt
+*.sqlite
+*.sqlite3
+
+# Environment and editor files
+.env
+.streamlit/secrets.toml
+.idea/
+.vscode/
+*.log
+
+# Week-by-week teaching examples and workshop materials
+/Week 08 - Pulling Real Data/
+/Week 09 - Hashing and Auth/
